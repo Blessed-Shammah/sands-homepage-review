@@ -1,0 +1,33 @@
+:root{color-scheme:light;--ink:#1a1d3c;--muted:#545774;--line:#d2d0e2;--surface:#fbfaff;--base:#f2f0f9;--accent:#e5f679}
+*{box-sizing:border-box}
+body{margin:0;background:var(--base);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+h1,h2,p{margin:0}
+a{color:inherit;text-underline-offset:.26em}
+:focus-visible{outline:3px solid #4651bb;outline-offset:4px}
+.wrap{width:min(100% - 36px,1160px);margin-inline:auto}
+.header{min-height:68px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:18px}
+.header a{min-height:44px;display:flex;align-items:center;font-weight:600;font-size:.9rem}
+.intro{max-width:49rem;padding:clamp(31px,6vw,78px) 0 clamp(22px,4vw,44px)}
+h1{font-size:clamp(2.5rem,7vw,5.5rem);line-height:.96;letter-spacing:-.075em;font-weight:680}
+.intro p,.concept-info p{color:var(--muted);margin-top:13px}
+.concept{overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:13px}
+.concept:focus-within{outline:2px solid #5455a2;outline-offset:3px}
+.concept-photo{display:block;background:#ded9f2;overflow:hidden}
+.concept-photo img{display:block;width:100%;height:auto;aspect-ratio:1.6;object-fit:cover;object-position:center top}
+.concept-info{padding:clamp(16px,3vw,29px)}
+.concept-info h2{font-size:clamp(1.42rem,3vw,2.1rem);letter-spacing:-.05em;line-height:1.04}
+.concept-info p{margin-top:9px}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:7px 18px;margin-top:17px}
+.actions a{display:inline-flex;gap:7px;align-items:center;min-height:44px;font-size:.91rem;font-weight:650}
+.actions .primary{background:var(--ink);color:white;border-radius:40px;text-decoration:none;padding-inline:14px}
+.actions .primary:hover{background:#383d79}
+.featured{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);align-items:stretch}
+.featured .concept-photo img{height:100%}
+.featured .concept-info{align-self:center;padding:clamp(20px,4vw,44px)}
+.featured h2{font-size:clamp(1.8rem,4vw,3.2rem)}
+.status{display:inline-flex;align-items:center;background:var(--accent);border-radius:99px;padding:4px 10px;font-size:.8rem;font-weight:690;margin-bottom:14px}
+.alternatives{margin:clamp(37px,6vw,72px) 0}
+.alternatives > h2{font-size:clamp(1.8rem,4vw,3rem);letter-spacing:-.06em;margin-bottom:15px}
+.concept-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.footer{padding:24px 0;border-top:1px solid var(--line);font-size:.9rem;color:var(--muted)}
+@media(max-width:690px){.featured,.concept-list{grid-template-columns:1fr}.featured .concept-photo img{height:auto}}
